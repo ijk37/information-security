@@ -104,7 +104,7 @@ These are examples, not a complete policy. A full version would add purpose, sco
 
 ---
 
-## In-Class Activity: GreenTech Remote Work Policy
+## Practice Activity: GreenTech Remote Work Policy
 
 **GreenTech Solutions** has 300 employees; about **40% work remotely** at least three days a week. They access email, customer records, shared files, and internal apps from home, some on **personal laptops**, many over home or public Wi-Fi. A laptop with customer data was recently **lost**, and several remote employees have **clicked phishing links**. Management wants a clear policy without making remote work unnecessarily hard.
 

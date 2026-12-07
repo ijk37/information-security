@@ -47,7 +47,7 @@
 | Alongside Modules 01–03 | 01 → 02 → 03 → 04 → 05 | cryptography first, then the hashing and authentication built on it |
 | Alongside Modules 04–06 | 06 → 07 → 08 | network defense, then detection, then response |
 | Alongside Modules 07–10 | 09 → 10 → 11 | risk, then access control, then policy |
-| Final weeks | 12 | brings everything together; start the assessment by Module 07 |
+| After Module 10 | 12 | brings everything together; you can start the assessment once you reach Module 07 |
 
 ## Running a project
 

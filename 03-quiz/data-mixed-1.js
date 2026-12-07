@@ -30,7 +30,7 @@ function sample(arr, n) {
   return out;
 }
 
-// ── Mixed 1 — MIDTERM REVIEW (modules 01–06) ────────────────────────────────
+// ── Mixed 1 — FOUNDATIONS & DEFENSES (modules 01–06) ────────────────────────────────
 // Fundamentals + technical controls: a 72-question pool, 30 shown per attempt.
 QUESTIONS["mixed-1"] = [].concat(
   sample(collectFrom(["01"]), 12),

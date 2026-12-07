@@ -15,35 +15,13 @@
 Supplemental references that support the notes, exercises, and projects.
 
 > [!NOTE]
-> The original course material (lecture slides, study guides, and assignment briefs) lives locally under `05-resources/` but is **not published**. It's excluded from the site build and from version control to respect the instructor's and publishers' copyright. Everything on this site is original writing based on the course topics.
-
-## Local Course Material
-
-| Folder | What it holds |
-| --- | --- |
-| `ISCS 0530 PPT/` | Ten lecture decks, the syllabus, quiz and midterm study guides, final-exam notes |
-| `ISCS 05530 Assignment/` | Homework, lab, and final-project briefs |
-
-### Lecture-to-module map
-
-| Lecture | Module(s) on this site |
-| --- | --- |
-| 01 · A Cryptography Primer | [01 · Cryptography](../01-notes/01-01-crypto-vocabulary-and-goals.md) |
-| 02 · Hash Functions, Signatures & PKI | [02 · Hashing, Signatures & PKI](../01-notes/02-01-hash-functions.md) |
-| 03.1 · Authentication: Passwords, MFA & Login | [03 · Authentication](../01-notes/03-01-factors-and-password-storage.md) |
-| 03.2 · Security Threats | [04 · Threats & Attacks](../01-notes/04-01-threat-landscape.md) |
-| 04 · Network Security: Firewalls & VPNs | [05 · Network Security](../01-notes/05-01-networking-for-security.md) |
-| 05 · Malware & Incident Response | [06 · Malware & Incident Response](../01-notes/06-01-malware-types-and-behavior.md) |
-| 06 · Governance & Risk Management | [07 · Governance & Risk](../01-notes/07-01-security-governance.md) |
-| 07 · Information Security Policies | [08 · Security Policies](../01-notes/08-01-policy-foundations.md) |
-| 08 · Access Control & Identity Management | [09 · Access Control & Identity](../01-notes/09-01-iaaa.md) |
-| 09 · Security Controls & Defense in Depth | [10 · Security Controls](../01-notes/10-01-control-classification.md) |
+> Everything on this site is original writing. Source material used while preparing it (slides, study guides) is kept in a local folder that is **never published**: it is excluded from the site build and from version control to respect its authors' and publishers' copyright.
 
 ## Textbook
 
 | Book | Use |
 | --- | --- |
-| Wenliang Du, *Computer Security: A Hands-on Approach*, 3rd ed. | Course textbook; strong on cryptography, PKI, TLS, and attack labs |
+| Wenliang Du, *Computer Security: A Hands-on Approach*, 3rd ed. | Recommended companion textbook; strong on cryptography, PKI, TLS, and attack labs |
 
 ## Standards & Frameworks
 
@@ -62,7 +40,7 @@ Supplemental references that support the notes, exercises, and projects.
 
 | Tool | Use | Link |
 | --- | --- | --- |
-| **Python 3** | Every project in this course runs on the standard library alone | [python.org](https://www.python.org/) |
+| **Python 3** | Every programming project here runs on the standard library alone | [python.org](https://www.python.org/) |
 | **OpenSSL** | Inspect certificates, hashes, and TLS connections | [openssl.org](https://www.openssl.org/) |
 | **Wireshark** | Packet capture and protocol analysis | [wireshark.org](https://www.wireshark.org/) |
 | **CyberChef** | Encoding, hashing, and classical ciphers in the browser | [gchq.github.io/CyberChef](https://gchq.github.io/CyberChef/) |

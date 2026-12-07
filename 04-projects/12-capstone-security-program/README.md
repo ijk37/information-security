@@ -39,7 +39,7 @@ The same company as [Project 11](../11-security-policy-suite/README.md), now wit
 | Incidents last year | two phishing-led mailbox takeovers; a lost unencrypted laptop; a week-long outage of the inventory server |
 | Budget | leadership will consider up to **$120,000 in year one** if the case is convincing |
 
-You may use a real organization you know instead, **anonymized**, if your instructor agrees.
+You may use a real organization you know instead, **anonymized**. (If you're doing this for a class, check with your instructor first.)
 
 ## 🧩 Milestones
 

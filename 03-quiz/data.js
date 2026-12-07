@@ -20,9 +20,9 @@ const TOPICS = [
   { id: "08", title: "Security Policies" },
   { id: "09", title: "Access Control & Identity" },
   { id: "10", title: "Security Controls" },
-  { id: "mixed-1", title: "Mixed 1 · Midterm Review (Modules 01–06)" },
+  { id: "mixed-1", title: "Mixed 1 · Foundations & Defenses (Modules 01–06)" },
   { id: "mixed-2", title: "Mixed 2 · Managing Security (Modules 07–10)" },
-  { id: "mixed-3", title: "Mixed 3 · Comprehensive Final (All Modules)" },
+  { id: "mixed-3", title: "Mixed 3 · Comprehensive Review (All Modules)" },
 ];
 
 // ── Quiz sizing ─────────────────────────────────────────────────────────────

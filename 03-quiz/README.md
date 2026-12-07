@@ -43,9 +43,9 @@ Cumulative re-mixes sampled from the module pools. Each holds a pool larger than
 
 | Quiz | Focus | Pool | Per attempt |
 |------|-------|------|-------------|
-| Mixed 1 | **Midterm review**: modules 01–06 (fundamentals and technical controls) | 72 | 30 |
+| Mixed 1 | **Foundations & defenses**: modules 01–06 (fundamentals and technical controls) | 72 | 30 |
 | Mixed 2 | **Managing security**: modules 07–10 (governance, policy, access, controls) | 64 | 30 |
-| Mixed 3 | **Comprehensive final**: all 10 modules | 90 | 40 |
+| Mixed 3 | **Comprehensive review**: all 10 modules | 90 | 40 |
 
 ---
 

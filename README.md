@@ -17,7 +17,7 @@
 
 </div>
 
-A graduate **information security** course organized into **notes, exercises, quizzes, and projects**. It runs from the technical foundations (cryptography, hashing and PKI, authentication, threats, network defenses, malware and incident response) to the management of security: governance, risk, policy, access control, and security controls. Browsable here on GitHub, and published as a polished site at **[ijk37.com/information-security](https://ijk37.com/information-security/)**.
+A complete, general-purpose **information security** course organized into **notes, exercises, quizzes, and projects**, built for self-study, classroom teaching, team training, or a refresher. It runs from the technical foundations (cryptography, hashing and PKI, authentication, threats, network defenses, malware and incident response) to the management of security: governance, risk, policy, access control, and security controls. Browsable here on GitHub, and published as a polished site at **[ijk37.com/information-security](https://ijk37.com/information-security/)**.
 
 > [!TIP]
 > Every project runs on the **Python standard library alone**: no `pip install` needed to run the labs.
@@ -32,7 +32,7 @@ A graduate **information security** course organized into **notes, exercises, qu
 | ✏️ [**Exercises**](02-exercises/README.md) | 10 practice sets mirroring the modules, every question with a full worked solution |
 | 🧪 [**Quiz Hub**](03-quiz/) | Interactive multiple-choice quizzes for every module, plus 3 cumulative mixed quizzes |
 | 🛠️ [**Projects**](04-projects/README.md) | 12 hands-on labs: cipher cracking, toy RSA, integrity monitoring, TOTP, log triage, risk registers, access engines, policy writing |
-| 📦 [**Resources**](05-resources/README.md) | Standards, frameworks, tools, and the lecture-to-module map |
+| 📦 [**Resources**](05-resources/README.md) | Standards, frameworks, a companion textbook, and tools |
 
 ---
 

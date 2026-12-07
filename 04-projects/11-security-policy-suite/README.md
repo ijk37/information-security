@@ -46,7 +46,7 @@ Read first: [08-02 Policy Types](../../01-notes/08-02-policy-types.md), [08-03 W
 | Data | customer names, addresses and order history; card payments (so **PCI DSS** applies); employee HR and payroll records |
 | Current state | no written security policies; shared logins on store PCs; staff have started pasting customer emails into public AI chatbots to draft replies |
 
-You may instead use an organization you know well, **anonymized**, if your instructor agrees.
+You may instead use an organization you know well, **anonymized**. (If you're doing this for a class, check with your instructor first.)
 
 ## 🧩 Tasks
 
