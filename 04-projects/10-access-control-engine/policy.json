@@ -1,0 +1,119 @@
+{
+  "_about": "Policy for a fictional university. Roles grant permissions (RBAC); rules add attribute conditions (ABAC). Deny rules override allow rules, and anything not allowed is denied.",
+  "review_date": "2026-12-01",
+  "dormant_days": 90,
+  "privileged_roles": ["IT Admin", "Registrar"],
+
+  "roles": {
+    "Faculty":    ["read:grade_record", "edit:grade_record", "read:course"],
+    "Registrar":  ["read:grade_record", "edit:grade_record", "read:course"],
+    "Student":    ["read:course"],
+    "AP Clerk":   ["edit:vendor_master", "enter:payment", "read:payment"],
+    "AP Manager": ["approve:payment", "read:payment"],
+    "IT Admin":   ["admin:server", "admin:audit_log"]
+  },
+
+  "rules": [
+    {
+      "id": "deny-unmanaged-device-edits",
+      "effect": "deny",
+      "action": "edit",
+      "resource": "grade_record",
+      "when": [["context.device_managed", "==", false]],
+      "why": "grades may only be changed from a managed device"
+    },
+    {
+      "id": "faculty-edit-own-course",
+      "effect": "allow",
+      "action": "edit",
+      "resource": "grade_record",
+      "when": [
+        ["user.roles", "contains", "Faculty"],
+        ["resource.course", "in", "user.assigned_courses"],
+        ["user.status", "==", "active"],
+        ["context.term_open", "==", true]
+      ]
+    },
+    {
+      "id": "registrar-late-change",
+      "effect": "allow",
+      "action": "edit",
+      "resource": "grade_record",
+      "when": [
+        ["user.roles", "contains", "Registrar"],
+        ["user.status", "==", "active"],
+        ["context.term_open", "==", false],
+        ["context.exception_ticket", "!=", null]
+      ]
+    },
+    {
+      "id": "faculty-read-own-course",
+      "effect": "allow",
+      "action": "read",
+      "resource": "grade_record",
+      "when": [
+        ["user.status", "==", "active"],
+        ["resource.course", "in", "user.assigned_courses"]
+      ]
+    },
+    {
+      "id": "approve-payment-within-limit",
+      "effect": "allow",
+      "action": "approve",
+      "resource": "payment",
+      "when": [
+        ["user.status", "==", "active"],
+        ["resource.amount", "<=", "user.approval_limit"],
+        ["resource.entered_by", "!=", "user.name"]
+      ]
+    },
+    {
+      "id": "enter-payment",
+      "effect": "allow",
+      "action": "enter",
+      "resource": "payment",
+      "when": [["user.status", "==", "active"]]
+    }
+  ],
+
+  "sod_conflicts": [
+    ["enter:payment", "approve:payment", "one person could create and approve their own payment"],
+    ["edit:vendor_master", "approve:payment", "one person could add a fake vendor and approve payments to it"],
+    ["admin:server", "admin:audit_log", "an admin who also controls the audit log could erase evidence of their own actions"]
+  ],
+
+  "users": {
+    "lee":   {"display": "Dr. Lee",   "roles": ["Faculty"], "status": "active",   "assigned_courses": ["CS101", "CS150"], "mfa": true,  "last_login": "2026-11-30"},
+    "park":  {"display": "Dr. Park",  "roles": ["Faculty"], "status": "inactive", "assigned_courses": ["MATH110"],        "mfa": true,  "last_login": "2026-08-14"},
+    "ortiz": {"display": "R. Ortiz",  "roles": ["Registrar"], "status": "active", "assigned_courses": [],                 "mfa": true,  "last_login": "2026-11-28"},
+    "diaz":  {"display": "M. Diaz",   "roles": ["AP Clerk"],  "status": "active",                                         "mfa": true,  "last_login": "2026-11-29"},
+    "reyes": {"display": "V. Reyes",  "roles": ["AP Manager"], "status": "active", "approval_limit": 5000,                "mfa": true,  "last_login": "2026-11-30"},
+    "chen":  {"display": "B. Chen",   "roles": ["AP Clerk", "AP Manager"], "status": "active", "approval_limit": 10000,  "mfa": true,  "last_login": "2026-11-27"},
+    "kim":   {"display": "J. Kim",    "roles": ["Faculty"], "status": "terminated", "assigned_courses": ["CS205"],        "mfa": true,  "last_login": "2026-05-20"},
+    "patel": {"display": "Q. Patel",  "roles": ["IT Admin"], "status": "active",                                          "mfa": false, "last_login": "2026-06-02"}
+  },
+
+  "resources": {
+    "grade:CS101-0042":  {"type": "grade_record", "course": "CS101"},
+    "grade:CS205-0007":  {"type": "grade_record", "course": "CS205"},
+    "grade:MATH110-0113": {"type": "grade_record", "course": "MATH110"},
+    "PAY-1001": {"type": "payment", "amount": 3200,  "entered_by": "diaz", "vendor": "Campus Office Supply"},
+    "PAY-1002": {"type": "payment", "amount": 12500, "entered_by": "diaz", "vendor": "Lab Equipment Co."},
+    "PAY-1003": {"type": "payment", "amount": 4800,  "entered_by": "chen", "vendor": "Northwind Consulting"}
+  },
+
+  "tests": [
+    {"user": "lee",   "action": "edit",    "resource": "grade:CS101-0042",  "context": {"term_open": true,  "device_managed": true},  "expect": "ALLOW", "note": "Exercise 09 Q6 case 1"},
+    {"user": "lee",   "action": "edit",    "resource": "grade:CS205-0007",  "context": {"term_open": true,  "device_managed": true},  "expect": "DENY",  "note": "Q6 case 2: not her course"},
+    {"user": "park",  "action": "edit",    "resource": "grade:MATH110-0113", "context": {"term_open": true, "device_managed": true},  "expect": "DENY",  "note": "Q6 case 3: on leave"},
+    {"user": "lee",   "action": "edit",    "resource": "grade:CS101-0042",  "context": {"term_open": false, "device_managed": true},  "expect": "DENY",  "note": "Q6 case 4: term closed"},
+    {"user": "ortiz", "action": "edit",    "resource": "grade:CS101-0042",  "context": {"term_open": false, "device_managed": true, "exception_ticket": "REG-2291"}, "expect": "ALLOW", "note": "registrar exception workflow"},
+    {"user": "lee",   "action": "edit",    "resource": "grade:CS101-0042",  "context": {"term_open": true,  "device_managed": false}, "expect": "DENY",  "note": "deny rule overrides the allow"},
+    {"user": "lee",   "action": "read",    "resource": "grade:CS205-0007",  "context": {},                                            "expect": "DENY",  "note": "need-to-know applies to reads too"},
+    {"user": "kim",   "action": "edit",    "resource": "grade:CS205-0007",  "context": {"term_open": true,  "device_managed": true},  "expect": "DENY",  "note": "leaver whose roles were never removed"},
+    {"user": "diaz",  "action": "approve", "resource": "PAY-1001",          "context": {},                                            "expect": "DENY",  "note": "no role grants approve:payment"},
+    {"user": "reyes", "action": "approve", "resource": "PAY-1001",          "context": {},                                            "expect": "ALLOW", "note": "within limit, entered by someone else"},
+    {"user": "reyes", "action": "approve", "resource": "PAY-1002",          "context": {},                                            "expect": "DENY",  "note": "over the approval limit"},
+    {"user": "chen",  "action": "approve", "resource": "PAY-1003",          "context": {},                                            "expect": "DENY",  "note": "dynamic SoD: cannot approve own entry"}
+  ]
+}

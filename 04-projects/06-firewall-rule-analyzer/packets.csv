@@ -1,0 +1,8 @@
+proto,src,dst,dport,note
+tcp,203.0.113.5,10.0.1.10,443,Customer browsing the website
+tcp,10.0.2.40,10.0.1.20,22,Admin SSH to the app server
+tcp,198.51.100.7,10.0.1.20,22,Internet host trying SSH
+tcp,10.0.2.15,10.0.1.30,22,Jump host SSH to the database
+tcp,198.51.100.66,10.0.3.25,3389,Internet host trying RDP to a staff PC
+udp,10.0.4.9,10.0.1.53,53,Staff PC DNS lookup
+tcp,198.51.100.80,10.0.1.40,445,Internet host trying SMB to the file server

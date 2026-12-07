@@ -1,0 +1,220 @@
+/* ── Information Security · ember red & steel blue theme ─────────────────── */
+
+:root {
+  --isec-ember: #A8321C;
+  --isec-ember-dark: #6B1E10;
+  --isec-ember-bright: #D4502E;
+  --isec-ember-light: #E0704F;
+  --isec-steel: #3F6C8C;
+  --isec-steel-deep: #2C4F68;
+  --isec-steel-bright: #6FA3C7;
+  --isec-steel-soft: #A9C8DE;
+  --isec-ink: #1F1715;
+  --isec-border: rgba(31, 23, 21, 0.14);
+
+  /* Drive Material's primary (header/nav/footer/links) and accent (hover) */
+  --md-primary-fg-color: #A8321C;
+  --md-primary-fg-color--light: #D4502E;
+  --md-primary-fg-color--dark: #6B1E10;
+  --md-accent-fg-color: #3F6C8C;
+}
+
+[data-md-color-scheme="slate"] {
+  --isec-border: rgba(255, 255, 255, 0.16);
+  --md-primary-fg-color: #A8321C;
+  --md-primary-fg-color--light: #D4502E;
+  --md-primary-fg-color--dark: #6B1E10;
+  --md-accent-fg-color: #6FA3C7;     /* brighter steel reads better on dark */
+  --md-typeset-a-color: #6FA3C7;
+}
+
+.md-header,
+.md-tabs {
+  box-shadow: none;
+}
+
+/* steel hairline under the header/tabs for the two-tone look */
+.md-tabs {
+  border-bottom: 3px solid var(--isec-steel);
+}
+
+.md-header__title {
+  font-weight: 700;
+}
+
+.md-typeset h1,
+.md-typeset h2 {
+  font-weight: 750;
+  letter-spacing: 0;
+}
+
+.md-typeset h1 {
+  margin-bottom: 0.9rem;
+  color: var(--isec-ember);
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: var(--isec-ember-light);
+}
+
+.md-typeset h2 {
+  border-bottom: 2px solid var(--isec-steel);
+  padding-bottom: 0.35rem;
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--isec-border);
+  border-radius: 0.4rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--isec-ember);
+  color: #fff;
+  font-weight: 700;
+}
+
+.md-typeset code {
+  border-radius: 0.25rem;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.45rem;
+}
+
+/* steel left rule on blockquotes */
+.md-typeset blockquote {
+  border-left: 0.2rem solid var(--isec-steel);
+}
+
+/* ── Home hero cards ──────────────────────────────────────────────────── */
+.isec-hero-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  margin: 1.5rem 0 2rem;
+}
+
+.md-typeset .isec-card {
+  align-items: center;
+  border: 1px solid var(--isec-border);
+  border-left: 0.35rem solid var(--isec-ember);
+  border-radius: 0.5rem;
+  color: var(--md-default-fg-color);
+  display: flex;
+  font-size: 1.05rem;
+  font-weight: 700;
+  gap: 0.55rem;
+  min-height: 5rem;
+  padding: 1rem;
+  text-decoration: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.md-typeset .isec-card:hover {
+  border-color: var(--isec-steel);
+  box-shadow: 0 0.55rem 1.4rem rgba(168, 50, 28, 0.22);
+  transform: translateY(-2px);
+}
+
+.md-typeset .isec-card-notes { border-left-color: var(--isec-ember); }
+.md-typeset .isec-card-exercises { border-left-color: var(--isec-steel); }
+.md-typeset .isec-card-quiz { border-left-color: var(--isec-ember-bright); }
+.md-typeset .isec-card-projects { border-left-color: var(--isec-steel-deep); }
+.md-typeset .isec-card-resources { border-left-color: var(--isec-ember-dark); }
+
+/* ── Part chips (Fundamentals / Technical / Management) ───────────────── */
+.md-typeset .isec-part {
+  border-radius: 0.35rem;
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-right: 0.3rem;
+  padding: 0.12rem 0.45rem;
+  text-transform: uppercase;
+}
+
+.md-typeset .isec-part-fund { background: rgba(168, 50, 28, 0.13); color: var(--isec-ember); }
+.md-typeset .isec-part-tech { background: rgba(63, 108, 140, 0.16); color: var(--isec-steel-deep); }
+.md-typeset .isec-part-mgmt { background: rgba(107, 30, 16, 0.12); color: var(--isec-ember-dark); }
+
+[data-md-color-scheme="slate"] .md-typeset .isec-part-fund { color: var(--isec-ember-light); }
+[data-md-color-scheme="slate"] .md-typeset .isec-part-tech { color: var(--isec-steel-soft); }
+[data-md-color-scheme="slate"] .md-typeset .isec-part-mgmt { color: #F0A58C; }
+
+.md-nav__item .md-nav__link--active {
+  font-weight: 700;
+}
+
+.md-footer {
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .isec-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .isec-card {
+    min-height: 4.25rem;
+  }
+}
+
+/* Learning resource hub navigation: right rail */
+.resource-sidebar-hub {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+}
+
+.resource-sidebar-hub__title {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  margin-bottom: 0.1rem;
+  text-transform: uppercase;
+}
+
+.resource-sidebar-hub__button {
+  align-items: center;
+  border: 1px solid var(--course-hub-color, var(--md-primary-fg-color));
+  border-radius: 0.45rem;
+  color: var(--course-hub-color, var(--md-primary-fg-color));
+  display: flex;
+  font-size: 0.68rem;
+  font-weight: 800;
+  justify-content: space-between;
+  line-height: 1.25;
+  padding: 0.42rem 0.5rem;
+  text-decoration: none;
+  transition: background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.resource-sidebar-hub__button::after {
+  content: "\2192";
+  flex-shrink: 0;
+  font-weight: 900;
+  margin-left: 0.45rem;
+}
+
+.resource-sidebar-hub__button:hover {
+  background-color: color-mix(in srgb, var(--course-hub-color, var(--md-primary-fg-color)) 10%, transparent);
+  box-shadow: 0 0.25rem 0.65rem color-mix(in srgb, var(--course-hub-color, var(--md-primary-fg-color)) 15%, transparent);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.resource-sidebar-hub__home { --course-hub-color: var(--md-primary-fg-color); }
+.resource-sidebar-hub__dsai { --course-hub-color: #34526b; }
+.resource-sidebar-hub__cyber { --course-hub-color: #b4122e; }
+
+[data-md-color-scheme="slate"] .resource-sidebar-hub__home { --course-hub-color: var(--isec-ember-light); }
+[data-md-color-scheme="slate"] .resource-sidebar-hub__dsai { --course-hub-color: #7fa3c2; }
+[data-md-color-scheme="slate"] .resource-sidebar-hub__cyber { --course-hub-color: #ef5d75; }

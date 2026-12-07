@@ -1,0 +1,7 @@
+id,asset,threat,owner,av,ef,aro,likelihood,impact,control,control_cost,ef_after,aro_after
+R1,Customer database,Breach via phished credentials,CISO,600000,0.25,1/3,4,5,Phishing-resistant MFA + sign-in monitoring,18000,0.25,0.1
+R2,Laptop fleet,Loss or theft of unencrypted laptops,IT Operations,120000,0.75,4,4,4,Full-disk encryption + remote wipe,25000,0.05,4
+R3,Data center,Major flood,COO,2000000,0.6,0.05,1,5,Off-site disaster-recovery replica,45000,0.15,0.05
+R4,File server,Ransomware encrypts shared files,IT Operations,400000,0.5,0.2,3,5,Immutable backups + quarterly restore tests,12000,0.1,0.2
+R5,Public website,Defacement,Marketing,50000,0.1,0.5,2,2,Web application firewall,9000,0.1,0.1
+R6,Payroll system,Insider payroll fraud,CFO,300000,0.2,0.1,2,4,Separation of duties + approval workflow,4000,0.2,0.02

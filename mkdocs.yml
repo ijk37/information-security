@@ -1,0 +1,206 @@
+site_name: Information Security
+site_description: A graduate information security course — cryptography, hashing and PKI, authentication, threats, network security, malware and incident response, governance and risk, security policy, access control, and security controls.
+site_author: Jahid
+site_url: https://ijk37.com/information-security/
+
+repo_name: ijk37/information-security
+repo_url: https://github.com/ijk37/information-security
+edit_uri: edit/main/
+
+docs_dir: .
+site_dir: ../information-security-site
+use_directory_urls: false
+exclude_docs: |
+  /README.md
+  mkdocs.yml
+  requirements.txt
+  .gitignore
+  .claude/**
+  .git/**
+  .venv/**
+  05-resources/**
+  !05-resources/README.md
+  tools/**
+  assets/site_design.md
+  01-notes.md
+  02-exercises.md
+  03-quiz.md
+  04-projects.md
+  03-quiz/README.md
+  **/__pycache__/**
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/images/infosec-logo.svg
+  favicon: assets/images/favicon.svg
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - announce.dismiss
+    - content.action.edit
+    - content.code.copy
+    - content.code.select
+    - content.tabs.link
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.path
+    - navigation.top
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+
+plugins:
+  - same-dir
+  - search
+  - callouts
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/javascripts/extra.js
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ijk37/information-security
+      name: GitHub repository
+
+not_in_nav: |
+  README.md
+
+nav:
+  - Home: index.md
+  - Notes:
+      - Overview: 01-notes/README.md
+      - "01 · Cryptography":
+          - "Vocabulary, Goals & Kerckhoffs": 01-notes/01-01-crypto-vocabulary-and-goals.md
+          - "Classical Ciphers": 01-notes/01-02-classical-ciphers.md
+          - "XOR, Stream Ciphers & the OTP": 01-notes/01-03-stream-ciphers-xor-otp.md
+          - "Block Ciphers: DES & AES": 01-notes/01-04-block-ciphers-des-aes.md
+          - "RSA & Public-Key Cryptography": 01-notes/01-05-rsa-public-key.md
+      - "02 · Hashing, Signatures & PKI":
+          - "Hash Functions": 01-notes/02-01-hash-functions.md
+          - "HMAC & Digital Signatures": 01-notes/02-02-hmac-and-digital-signatures.md
+          - "PKI & the Chain of Trust": 01-notes/02-03-pki-certificates.md
+          - "PKI Failures & TLS": 01-notes/02-04-pki-failures-and-tls.md
+      - "03 · Authentication":
+          - "Factors & Password Storage": 01-notes/03-01-factors-and-password-storage.md
+          - "Cracking, Entropy & Stuffing": 01-notes/03-02-password-cracking-and-entropy.md
+          - "Multi-Factor Authentication": 01-notes/03-03-multi-factor-authentication.md
+          - "OAuth, OIDC, Passkeys & Sessions": 01-notes/03-04-oauth-oidc-passkeys-sessions.md
+      - "04 · Threats & Attacks":
+          - "The Threat Landscape": 01-notes/04-01-threat-landscape.md
+          - "Malware & Social Engineering": 01-notes/04-02-malware-and-social-engineering.md
+          - "Network & Credential Attacks": 01-notes/04-03-network-and-credential-attacks.md
+          - "Web, Advanced & Insider Threats": 01-notes/04-04-web-advanced-insider-threats.md
+      - "05 · Network Security":
+          - "Networking for Security": 01-notes/05-01-networking-for-security.md
+          - "Firewalls": 01-notes/05-02-firewalls.md
+          - "Cloud Security Groups & VPNs": 01-notes/05-03-cloud-security-and-vpns.md
+          - "TLS, DNSSEC & Wi-Fi": 01-notes/05-04-traffic-encryption-and-wifi.md
+          - "Segmentation & Monitoring": 01-notes/05-05-segmentation-and-monitoring.md
+      - "06 · Malware & Incident Response":
+          - "Malware Types & Behavior": 01-notes/06-01-malware-types-and-behavior.md
+          - "Entry, Attack Chain & Detection": 01-notes/06-02-malware-entry-and-detection.md
+          - "The Incident Response Process": 01-notes/06-03-incident-response-process.md
+          - "Ransomware Case Study": 01-notes/06-04-ransomware-case-study.md
+      - "07 · Governance & Risk":
+          - "Security Governance & Roles": 01-notes/07-01-security-governance.md
+          - "Risk Assessment": 01-notes/07-02-risk-assessment.md
+          - "Quantitative Risk: SLE, ARO, ALE": 01-notes/07-03-quantitative-risk.md
+          - "Risk Treatment & Appetite": 01-notes/07-04-risk-treatment.md
+          - "NIST CSF 2.0 & ISO/IEC 27001": 01-notes/07-05-nist-csf-and-iso-27001.md
+      - "08 · Security Policies":
+          - "Policy Foundations & Hierarchy": 01-notes/08-01-policy-foundations.md
+          - "EISP, ISSP & SysSP": 01-notes/08-02-policy-types.md
+          - "Writing an Effective Policy": 01-notes/08-03-writing-effective-policies.md
+          - "Lifecycle & the AI-Use Case": 01-notes/08-04-policy-lifecycle-and-ai-policy.md
+      - "09 · Access Control & Identity":
+          - "Identification to Accountability": 01-notes/09-01-iaaa.md
+          - "Access Control Principles": 01-notes/09-02-access-control-principles.md
+          - "DAC, MAC, RBAC & ABAC": 01-notes/09-03-access-control-models.md
+          - "Lifecycle & Privileged Access": 01-notes/09-04-identity-lifecycle-and-privileged-access.md
+      - "10 · Security Controls":
+          - "Classifying Controls": 01-notes/10-01-control-classification.md
+          - "Defense in Depth": 01-notes/10-02-defense-in-depth-layers.md
+          - "Effectiveness & Selection": 01-notes/10-03-control-effectiveness-and-selection.md
+          - "Catalogs & Control Plans": 01-notes/10-04-control-frameworks-and-planning.md
+  - Exercises:
+      - Overview: 02-exercises/README.md
+      - "01 · Cryptography": 02-exercises/01-cryptography-exe.md
+      - "02 · Hashing, Signatures & PKI": 02-exercises/02-hashing-signatures-pki-exe.md
+      - "03 · Authentication": 02-exercises/03-authentication-exe.md
+      - "04 · Threats & Attacks": 02-exercises/04-threats-and-attacks-exe.md
+      - "05 · Network Security": 02-exercises/05-network-security-exe.md
+      - "06 · Malware & Incident Response": 02-exercises/06-malware-incident-response-exe.md
+      - "07 · Governance & Risk": 02-exercises/07-governance-risk-exe.md
+      - "08 · Security Policies": 02-exercises/08-security-policies-exe.md
+      - "09 · Access Control & Identity": 02-exercises/09-access-control-exe.md
+      - "10 · Security Controls": 02-exercises/10-security-controls-exe.md
+  - Quiz: 03-quiz/index.html
+  - Projects:
+      - Overview: 04-projects/README.md
+      - "01 · Classical Cipher Cracker": 04-projects/01-classical-cipher-cracker/README.md
+      - "02 · Toy RSA & Signatures": 04-projects/02-toy-rsa-and-signatures/README.md
+      - "03 · File Integrity Monitor": 04-projects/03-file-integrity-monitor/README.md
+      - "04 · Password Storage Lab": 04-projects/04-password-storage-lab/README.md
+      - "05 · TOTP Authenticator": 04-projects/05-totp-authenticator/README.md
+      - "06 · Firewall Rule Analyzer": 04-projects/06-firewall-rule-analyzer/README.md
+      - "07 · Auth-Log Triage": 04-projects/07-auth-log-triage/README.md
+      - "08 · Ransomware Tabletop": 04-projects/08-ransomware-tabletop/README.md
+      - "09 · Quantitative Risk Register": 04-projects/09-quantitative-risk-register/README.md
+      - "10 · Access Control Engine": 04-projects/10-access-control-engine/README.md
+      - "11 · Security Policy Suite": 04-projects/11-security-policy-suite/README.md
+      - "12 · Capstone: Security Program": 04-projects/12-capstone-security-program/README.md
+  - Resources: 05-resources/README.md

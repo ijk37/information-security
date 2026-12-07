@@ -1,0 +1,11 @@
+id,action,proto,src,dst,dport,comment
+1,allow,tcp,any,10.0.1.10,443,Public HTTPS to the web server
+2,allow,tcp,10.0.2.0/24,10.0.1.20,22,Admin subnet SSH to the app server
+3,deny,tcp,any,10.0.1.0/24,22,Block SSH into the DMZ
+4,allow,tcp,10.0.2.15,10.0.1.30,22,Jump host SSH to the database server
+5,allow,tcp,any,any,3389,Temporary vendor RDP access
+6,allow,udp,10.0.0.0/16,10.0.1.53,53,Internal DNS
+7,allow,udp,10.0.2.0/24,10.0.1.53,53,Admin DNS
+8,allow,any,any,any,any,TEMP troubleshooting - remove after outage
+9,deny,tcp,any,10.0.1.40,445,Block SMB to the file server
+10,deny,any,any,any,any,Default deny

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Information Security">
+  <defs>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6B1E10"/>
+      <stop offset="0.55" stop-color="#A8321C"/>
+      <stop offset="1" stop-color="#8A2915"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2C4F68"/>
+      <stop offset="1" stop-color="#6FA3C7"/>
+    </linearGradient>
+    <pattern id="hex" width="120" height="26" patternUnits="userSpaceOnUse">
+      <text x="0" y="18" font-family="Consolas, Menlo, monospace" font-size="14" fill="#ffffff" opacity="0.07">3f a9 0c e7 52 1b</text>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="1200" height="260" rx="20" fill="url(#ember)"/>
+  <rect x="640" y="0" width="560" height="248" fill="url(#hex)"/>
+  <!-- accent bottom bar -->
+  <rect x="0" y="248" width="1200" height="12" fill="url(#steel)"/>
+
+  <!-- shield + padlock motif (right side) -->
+  <g transform="translate(948 36)">
+    <path d="M86 0 L172 30 V96 C172 150 134 186 86 204 C38 186 0 150 0 96 V30 Z"
+          fill="#2C4F68" stroke="#A9C8DE" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M86 16 L158 41 V96 C158 140 127 170 86 186 C45 170 14 140 14 96 V41 Z"
+          fill="none" stroke="#6FA3C7" stroke-width="2" opacity="0.7"/>
+    <!-- shackle -->
+    <path d="M62 98 V78 C62 63 72 54 86 54 C100 54 110 63 110 78 V98"
+          fill="none" stroke="#F3D9CF" stroke-width="10" stroke-linecap="round"/>
+    <!-- lock body -->
+    <rect x="50" y="96" width="72" height="58" rx="10" fill="#F3D9CF"/>
+    <circle cx="86" cy="119" r="9" fill="#A8321C"/>
+    <rect x="82" y="122" width="8" height="18" rx="3" fill="#A8321C"/>
+  </g>
+
+  <!-- text -->
+  <text x="64" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#A9C8DE">CRYPTOGRAPHY &#183; NETWORKS &#183; GOVERNANCE</text>
+  <text x="60" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">Information Security</text>
+  <text x="64" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#F3D9CF">Ciphers to Controls  &#124;  Notes &#183; Exercises &#183; Quizzes &#183; Projects</text>
+</svg>
