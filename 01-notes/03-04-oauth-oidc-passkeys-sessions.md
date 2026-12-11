@@ -34,7 +34,7 @@
 
 - The game **never sees your Facebook password**; it only receives a token with specific, limited **scopes**.
 - Tokens can be **revoked** without changing your password.
-- Public clients (mobile apps, single-page apps) add **PKCE** so a stolen authorization code can't be redeemed by an attacker.
+- **PKCE** (Proof Key for Code Exchange) ties the authorization code to the app that started the flow, so a stolen code can't be redeemed by an attacker. It is required for public clients (mobile apps, single-page apps) and now recommended for every client (RFC 9700, 2025).
 
 > [!IMPORTANT]
 > OAuth was designed for **authorization** (what an app may access), **not authentication** (who you are). An access token says "the bearer may read the friends list," not "this user is Alice." Treating it as a login proof caused real vulnerabilities, which is the gap OpenID Connect fills.
@@ -138,7 +138,7 @@ Underneath all of it: hashing, HMAC, signatures, and PKI from the last two modul
 | Term | Meaning |
 |------|---------|
 | OAuth 2.0 | Delegated **authorization** via scoped access tokens |
-| PKCE | Protects the auth-code flow for public clients |
+| PKCE | Binds the auth code to the app that requested it; required for public clients, recommended for all |
 | OIDC | **Authentication** layer; issues a signed **ID token** |
 | JWT | `header.payload.signature`, verified with the issuer's public key |
 | Passkey | Device-bound key pair (FIDO2/WebAuthn), phishing-resistant |

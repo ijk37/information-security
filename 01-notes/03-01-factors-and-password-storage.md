@@ -87,8 +87,8 @@ Purpose-built password hashes are **deliberately slow and tunable**:
 
 | Algorithm | Year | Key feature |
 |-----------|------|-------------|
-| **PBKDF2** | 2000 | Repeats HMAC many times (iteration count); widely supported, FIPS-approved |
 | **bcrypt** | 1999 | **Cost factor**: `2^cost` rounds; each +1 doubles the work; salt built in |
+| **PBKDF2** | 2000 | Repeats HMAC many times (iteration count); widely supported, FIPS-approved |
 | **scrypt** | 2009 | **Memory-hard**: needs lots of RAM, which blunts GPU/ASIC rigs |
 | **Argon2** (Argon2id) | 2015 | **Winner of the Password Hashing Competition**; tunable time, memory, and parallelism; current first choice |
 

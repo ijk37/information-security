@@ -145,6 +145,18 @@ XYZ University runs **registration, grades, payroll, and HR** in the cloud. User
 
 ---
 
+## Quick Reference
+
+| Term | Key point |
+|------|-----------|
+| Access control matrix | Roles × resources; exposes overprivilege and conflicting duties |
+| ACL / capability list | The matrix stored per resource (column) / per subject (row) |
+| Joiner–mover–leaver | Grant, adjust (add new, remove old), and revoke access over time |
+| Privileged access (PAM) | Separate admin identities, phishing-resistant MFA, just-in-time elevation, vaulted credentials |
+| Non-human identities | Least privilege, short-lived secrets, a named owner, removal when retired |
+| Break-glass access | Approved, time-limited, fully logged emergency access |
+| Access certification | Data owners periodically confirm each permission is still needed |
+
 ## Common Mistakes
 
 - Building the matrix from what the software allows instead of what the business needs.

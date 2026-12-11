@@ -112,7 +112,7 @@ Both keys are equally plausible. **Every six-letter plaintext is possible**, and
 
 During the 1940s, Soviet intelligence encrypted cables between the US and Moscow with one-time pads. Under wartime pressure, the manufacturer **duplicated some pad pages**, which broke the "use once" rule.
 
-US Army codebreakers spent decades exploiting those reused pages (the program ran from 1943 to 1980). Decrypts exposed Soviet atomic espionage, including Klaus Fuchs and the Rosenberg network.
+American codebreakers, first in the US Army's Signal Intelligence Service and later at the NSA, spent decades exploiting those reused pages (the program ran from 1943 to 1980). Decrypts exposed Soviet atomic espionage, including Klaus Fuchs and the Rosenberg network.
 
 The OTP itself was never "broken." The **key reuse** was. That is the same `P1 ⊕ P2` weakness shown in the warning box above.
 

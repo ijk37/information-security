@@ -50,7 +50,7 @@ Every HOTP vector (RFC 4226 Appendix D) and every TOTP vector (RFC 6238 Appendix
 python totp.py code --secret JBSWY3DPEHPK3PXP --time 1700000000
 ```
 
-must print `324550`. Change `--time` by 29 seconds and by 31 seconds: when does the code change, and why?
+must print `324550`, valid for 10 more seconds. Now try `--time 1700000009`, `1700000010` and `1700000040`. Why does the code change after 10 seconds rather than 30?
 
 ### Part C: Pair with a real app
 

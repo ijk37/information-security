@@ -68,6 +68,9 @@ entropy (bits) = length × log2(character set size)
 
 **Length beats complexity.** Four extra lowercase letters out-do mixing every character type, for far less typing effort. That is why modern guidance (NIST SP 800-63B) favors **long passphrases** over forced complexity rules.
 
+> [!NOTE]
+> **What current guidance says.** NIST SP 800-63B-4 (final in 2025) tells sites to require at least **15 characters** when a password is the only factor (8 when it is one factor of MFA); to accept at least 64 characters, spaces included; to **screen** new passwords against breached and common-password lists; to drop **composition rules** ("one symbol, one digit"); and to stop **forced periodic changes**, requiring a change only when there is evidence of compromise.
+
 ### Time to crack: the hash function decides
 
 At **10 billion guesses/second** (a fast, unsalted hash on GPU hardware):
@@ -78,13 +81,13 @@ At **10 billion guesses/second** (a fast, unsalted hash on GPU hardware):
 | 8 from all 94 | 6.10 × 10^15 | **~7 days** |
 | 12 from all 94 | 4.76 × 10^23 | **~1.5 million years** |
 
-Now protect the **same** 8-lowercase password with **bcrypt**, where a realistic attacker manages around **10 guesses/second** per hash:
+Now protect the **same** 8-lowercase password with **bcrypt** at cost 12. The same GPU that computed 10 billion fast hashes per second now manages only about **1,000 guesses per second**:
 
 ```text
-2.09 × 10^11 guesses ÷ 10 per second ≈ 2.09 × 10^10 s ≈ 662 years
+2.09 × 10^11 guesses ÷ 10^3 per second ≈ 2.09 × 10^8 s ≈ 6.6 years
 ```
 
-Same password, same attacker. **The hash function alone is the difference between seconds and centuries.**
+Same password, same hardware: about **21 seconds versus 6.6 years**, a ten-million-fold slowdown. **The hash function alone makes that difference**, and each +1 on the bcrypt cost doubles it again (cost 14 → about 26 years).
 
 > [!NOTE]
 > These are **worst-case** times for random passwords. Human-chosen passwords fall much faster, because dictionaries and rules try the likely ones first. Entropy math assumes the password was chosen randomly.

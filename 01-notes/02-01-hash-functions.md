@@ -15,7 +15,7 @@ Encryption keeps data secret. It does **not** prove that a file wasn't corrupted
 
 ```text
 "hello"  ──► SHA-256 ──► 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
-"hellp"  ──► SHA-256 ──► fdd7585e08c4e2af…            (one letter changed: every character differs)
+"hellp"  ──► SHA-256 ──► fdd7585e08c4e2af…            (one letter changed: a completely different digest)
 a 4 GB ISO ─► SHA-256 ──► still exactly 64 hex characters (256 bits)
 ```
 

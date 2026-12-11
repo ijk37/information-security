@@ -22,7 +22,7 @@ Run a **tabletop exercise**: a structured, discussion-based walkthrough of a ran
 
 ## 📚 Background
 
-- The NIST incident-response life cycle: **Preparation → Detection & Analysis → Containment, Eradication & Recovery → Post-Incident Activity** (SP 800-61).
+- The NIST incident-response life cycle: **Preparation → Detection & Analysis → Containment, Eradication & Recovery → Post-Incident Activity** (SP 800-61 Rev. 2). Rev. 3 (2025) regroups the same work under the six CSF 2.0 Functions, but these four phases remain the easiest way to run a tabletop.
 - Modern ransomware is usually **double extortion**: data is stolen *and* encrypted, so restoring from backup doesn't end the incident.
 - Good tabletops test *decisions and communication*, not technical skill: who decides, who is told, what evidence is kept, and what is said publicly.
 

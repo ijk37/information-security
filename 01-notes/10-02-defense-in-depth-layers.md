@@ -1,5 +1,9 @@
 # 10-02: Defense in Depth: Six Layers
 
+[04-04](04-04-web-advanced-insider-threats.md) introduced defense in depth as the idea that ties the threat survey together. This lesson turns it into a management tool: six layers of controls, what belongs in each, and how they combine to interrupt a real attack.
+
+---
+
 ## Why One Layer Is Not Enough
 
 - People make mistakes, credentials get stolen, and software has vulnerabilities.

@@ -136,6 +136,18 @@ These are examples, not a complete policy. A full version would add purpose, sco
 
 ---
 
+## Quick Reference
+
+| Stage or idea | Key point |
+|---------------|-----------|
+| 1 Identify the need | A real risk, obligation, new technology, or incident |
+| 2 Draft | Owner plus HR, legal, IT, and business input; check feasibility |
+| 3 Review and approve | Formal approval gives legitimacy; set an effective date and version |
+| 4 Communicate and implement | Publish, train, update standards and procedures, collect acknowledgments |
+| 5 Monitor and enforce | Gather evidence; find out *why* people don't comply |
+| 6 Review, update, or retire | Scheduled and event-driven reviews; keep version history |
+| AI-use policy | Approved tools, data that must never be entered, human review, code review, reporting |
+
 ## Common Mistakes
 
 - Skipping approval, so the policy has no authority.

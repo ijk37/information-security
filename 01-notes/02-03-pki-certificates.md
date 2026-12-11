@@ -79,7 +79,7 @@ A certificate can become untrustworthy **before** it expires, for example when i
 | **OCSP stapling** | The server fetches a fresh signed OCSP response and "staples" it to the handshake | Better privacy and speed, but only if the server is configured for it |
 | **Short-lived certificates** | Certificates valid for days or weeks, so a stolen one expires quickly | Needs automated renewal (ACME/Let's Encrypt) |
 
-Revocation is the part of PKI **most likely to fail quietly**. Many clients don't check at all, which is why the industry keeps shortening maximum certificate lifetimes.
+Revocation is the part of PKI **most likely to fail quietly**. Many clients don't check at all, which is why the industry keeps shortening maximum certificate lifetimes: in 2025 the CA/Browser Forum voted to cut the limit for public TLS certificates in stages, from 398 days to **200 days (2026)**, **100 days (2027)**, and **47 days (2029)**. OCSP is fading too. Public CAs must now publish CRLs but may skip OCSP, and Let's Encrypt, the largest CA, switched its OCSP service off in 2025.
 
 ---
 

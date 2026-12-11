@@ -32,7 +32,7 @@ Supplemental references that support the notes, exercises, and projects.
 | **NIST SP 800-61 Rev. 3** | Incident response recommendations aligned to CSF 2.0 | [csrc.nist.gov](https://csrc.nist.gov/pubs/sp/800/61/r3/final) |
 | **NIST SP 800-63B** | Digital identity: authentication and passwords | [pages.nist.gov/800-63-4](https://pages.nist.gov/800-63-4/) |
 | **ISO/IEC 27001:2022** | ISMS requirements, Annex A controls | [iso.org](https://www.iso.org/standard/27001) |
-| **CIS Critical Security Controls v8** | 18 prioritized safeguard groups | [cisecurity.org](https://www.cisecurity.org/controls) |
+| **CIS Critical Security Controls v8.1** | 18 prioritized controls containing 153 safeguards | [cisecurity.org](https://www.cisecurity.org/controls) |
 | **OWASP Top 10** | The most critical web-application risks | [owasp.org](https://owasp.org/www-project-top-ten/) |
 | **MITRE ATT&CK** | Adversary tactics and techniques | [attack.mitre.org](https://attack.mitre.org/) |
 

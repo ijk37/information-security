@@ -116,6 +116,17 @@ DETECT ──► CONTAIN ──► ERADICATE ──► RECOVER ──► LEARN
 
 ---
 
+## Quick Reference
+
+| Item | Key point |
+|------|-----------|
+| Likely entry | A macro-enabled attachment (`.xlsm`) opened by a user |
+| First moves | Activate the IR process, name an incident lead, isolate hosts (don't shut them down) |
+| Preserve | Logs, alerts, the workbook and its hash, memory and disk images |
+| Before restoring | Remove persistence and close the entry point, or the attacker re-encrypts |
+| Ransom decision | Weigh safety, backups, data theft, sanctions, and outside advice; payment guarantees nothing |
+| Lessons learned | Each improvement gets an owner, a deadline, and evidence that it works |
+
 ## Common Mistakes
 
 - Jumping to "restore from backup" before containment and eradication.

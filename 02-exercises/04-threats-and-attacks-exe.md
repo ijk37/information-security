@@ -141,7 +141,7 @@ cur.execute("SELECT * FROM users WHERE name = ? AND pw_hash = ?", (user, pw_hash
 **Solution**
 
 1. **Stored:** the malicious script is saved on the server (a comment or profile field) and runs for **every** visitor. **Reflected:** the script arrives in a crafted link or request and is echoed back in that one response, so the victim must be lured to the link.
-2. **Context-aware output encoding** (turn `<` into `&lt;`), a strict **Content Security Policy**, input validation, and **`HttpOnly`** session cookies so stolen script access can't read them.
+2. **Context-aware output encoding** (turn `<` into `&lt;`), a strict **Content Security Policy**, input validation, and **`HttpOnly`** session cookies, so an injected script can't read them.
 
 ---
 

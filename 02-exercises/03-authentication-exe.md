@@ -91,7 +91,7 @@ A database stores `SHA-256(password)` with no salt.
 **Solution**
 
 1. **Rainbow tables** (precomputed hash→password lookups), and spotting **identical passwords** across users because equal passwords give equal hashes. On top of that, SHA-256 is **fast**, so brute force runs at billions of guesses per second.
-2. A **unique random salt per user** plus a **deliberately slow, memory-hard** password hash: **Argon2id**, scrypt, or bcrypt. Store the algorithm, parameters, salt, and hash together.
+2. A **unique random salt per user** plus a **deliberately slow** password hash: **Argon2id** or scrypt (both memory-hard), or bcrypt. Store the algorithm, parameters, salt, and hash together.
 3. bcrypt's cost is a power of two: `2^12 / 2^10 = 4×` slower. Legitimate logins barely notice; an attacker's billion-guess workload becomes four times as expensive.
 
 ---

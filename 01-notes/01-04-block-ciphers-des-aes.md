@@ -59,7 +59,7 @@ DES's design held up well; no shortcut attack ever made it practically weak. Its
 | 1999 | Deep Crack + distributed.net: about **22 hours** |
 | 2001 | AES published as the replacement |
 
-The stopgap was **Triple DES (3DES)**: encrypt-decrypt-encrypt with two or three keys, giving an effective strength of about 112 bits. It was slow and kept DES's small 64-bit block. NIST deprecated it and disallowed it after 2023.
+The stopgap was **Triple DES (3DES)**: encrypt-decrypt-encrypt with three independent keys (about 112 bits of effective strength) or two (only about 80). It was slow and kept DES's small 64-bit block. NIST deprecated it and disallowed it after 2023.
 
 > **Lesson:** DES's downfall was key length, not algorithm design. Hardware gets faster every year; a key size has to allow for that.
 

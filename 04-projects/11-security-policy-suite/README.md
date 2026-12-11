@@ -26,7 +26,7 @@ Write a small but complete **policy set** for a fictional company: one **Enterpr
 |----------|---------|-------------------|
 | **EISP** | why security matters here, who is responsible, and the authority behind it | "Every employee is responsible for protecting company and customer information." |
 | **ISSP** | the rules for one topic or technology | "Company data may only be entered into AI tools approved by IT." |
-| **Standard** | measurable, mandatory specifics | "Passwords are at least 14 characters; MFA is required for all remote access." |
+| **Standard** | measurable, mandatory specifics | "Passwords are at least 15 characters; MFA is required for all remote access." |
 | **Procedure** | step-by-step instructions | "1. Open the identity portal. 2. Select *Reset MFA*. 3. ..." |
 | Guideline | recommended (not mandatory) practice | "Consider using a password manager." |
 

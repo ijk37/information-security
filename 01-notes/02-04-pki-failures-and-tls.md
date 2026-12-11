@@ -9,7 +9,7 @@ Two famous incidents show where PKI breaks in practice. In both, **the cryptogra
 | | |
 |---|---|
 | **Victim** | DigiNotar, a small Dutch Certificate Authority trusted by every major browser |
-| **When** | Breached in **July 2011**; discovered publicly in late August |
+| **When** | Attackers were inside from **mid-June 2011** and issued the first fraudulent certificate on **July 10**; the breach became public in late August |
 | **What happened** | Attackers took over DigiNotar's CA servers and issued **more than 500 fraudulent certificates**, including one for **`*.google.com`**, valid for any Google subdomain |
 | **Impact** | The fake Google certificate was used for man-in-the-middle interception of Gmail and other Google services, affecting an estimated **300,000 users, mostly in Iran**, for weeks |
 | **How it was caught** | Google Chrome had **pinned** Google's certificates, so a Chrome user in Iran got an error and reported it |

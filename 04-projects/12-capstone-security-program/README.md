@@ -33,7 +33,7 @@ The same company as [Project 11](../11-security-policy-suite/README.md), now wit
 | Identity | Microsoft 365; MFA for IT staff only; shared logins on store PCs; leavers' accounts removed "when someone remembers" |
 | Endpoints | 60 Windows laptops and PCs with built-in antivirus; no disk encryption on laptops; patching is manual |
 | Network | one flat network per store; guest Wi-Fi shares the store network; card terminals on the same network |
-| Applications | hosted e-commerce platform; an on-premises inventory server (Windows Server 2016) reachable over RDP from the internet "for the vendor" |
+| Applications | hosted e-commerce platform; an on-premises inventory server (Windows Server 2016, whose extended support ends in January 2027) reachable over RDP from the internet "for the vendor" |
 | Data | about 120,000 customer records; card payments in stores and online (**PCI DSS** applies) |
 | Backups | nightly to a USB drive in the server room; never restore-tested |
 | Incidents last year | two phishing-led mailbox takeovers; a lost unencrypted laptop; a week-long outage of the inventory server |
@@ -47,7 +47,7 @@ You may use a real organization you know instead, **anonymized**. (If you're doi
 |-----:|-----------|-------------|
 | 1 | **Assessment** | asset inventory (top 15 assets), data-flow sketch, current-state profile against the six NIST CSF 2.0 functions (Govern, Identify, Protect, Detect, Respond, Recover) with a maturity score of 0–4 for each |
 | 2 | **Risk register** | 10–12 risks with qualitative scores *and* SLE/ALE for the top five; treatment decision for each (mitigate, transfer, accept, avoid). [Project 09's script](../09-quantitative-risk-register/README.md) can do the arithmetic |
-| 3 | **Control plan and policies** | 12–20 controls, each mapped to a risk, a CSF subcategory and an NIST SP 800-53 family; classified by type (administrative, technical, physical) and function (preventive, detective, corrective); costed and scheduled in quarters. Plus an EISP and two ISSPs (reuse and improve Project 11) |
+| 3 | **Control plan and policies** | 12–20 controls, each mapped to a risk, a CSF subcategory and a NIST SP 800-53 family; classified by type (administrative, technical, physical) and function (preventive, detective, corrective); costed and scheduled in quarters. Plus an EISP and two ISSPs (reuse and improve Project 11) |
 | 4 | **IR plan and briefing** | a 3–5 page incident-response plan with a ransomware playbook (use [Project 08](../08-ransomware-tabletop/README.md)); a 10-minute executive briefing with at most 8 slides; a one-page executive summary |
 
 Use [capstone-template.md](capstone-template.md) for the written report.

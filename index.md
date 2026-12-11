@@ -39,15 +39,6 @@ It's built to be used in more than one way: on your own, as a full course or a f
 | **Training a team** | Pick the modules that match the audience: 03 Authentication and 04 Threats for all staff, 06 Incident Response with the ransomware tabletop for responders, 07–08 for managers and policy owners. |
 | **Refreshing or reviewing** | Read each note's Quick Reference table, then take the module quizzes or the comprehensive review quiz to find the gaps. |
 
-## Ways to Use It
-
-| If you're... | Try this |
-| --- | --- |
-| **Learning on your own** | Follow the modules in order and use the learning flow above; the projects show you the expected output, so you can check your own work. |
-| **Teaching a course** | Use the 10 modules as the term plan, the exercise sets as practice or homework, the mixed quizzes as reviews, and the projects (several with rubrics) as assignments. Modules also stand alone, so you can lift just the ones you need. |
-| **Training a team** | Pick the modules that match the audience: 03 Authentication and 04 Threats for all staff, 06 Incident Response with the ransomware tabletop for responders, 07–08 for managers and policy owners. |
-| **Refreshing or reviewing** | Read each note's Quick Reference table, then take the module quizzes or the comprehensive review quiz to find the gaps. |
-
 ## Modules
 
 | # | Part | Module | Covers | Start |

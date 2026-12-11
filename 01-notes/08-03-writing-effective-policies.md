@@ -94,7 +94,7 @@ Review on a **defined schedule** (often annually) and when **triggers** occur: n
 | Layer | Text |
 |-------|------|
 | **Policy statement** | "Users must protect organizational account credentials and must not share passwords with any other person." |
-| **Supporting standard** | "Passwords must contain at least 12 characters, and MFA is required for privileged and remote-access accounts." |
+| **Supporting standard** | "Passwords must contain at least 15 characters, and MFA is required for privileged and remote-access accounts." |
 | **Supporting procedure** | "The service desk follows the approved identity-verification process before resetting credentials." |
 
 The policy stays stable while the standard and procedure change with technology. That's the hierarchy from [08-01](08-01-policy-foundations.md) at work.

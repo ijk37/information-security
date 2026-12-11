@@ -74,7 +74,7 @@ TLS and a properly configured VPN both defeat these attacks **even if the attack
 | **WEP** | 1997 | RC4 | Broken; crackable in minutes |
 | **WPA** | 2003 | TKIP (RC4-based stopgap) | Deprecated |
 | **WPA2** | 2004 | **AES-CCMP** | Still common. Two separate weaknesses: (1) in **WPA2-Personal**, a captured **4-way handshake** allows **offline dictionary attacks** on the passphrase; (2) the **KRACK** (Key Reinstallation Attack, 2017) flaw let attackers force nonce reuse (patched in clients) |
-| **WPA3** | 2018 | AES (GCMP-256 in Enterprise mode) | **SAE** (Simultaneous Authentication of Equals, "Dragonfly") replaces the pre-shared-key handshake and **resists offline guessing**; provides **forward secrecy** |
+| **WPA3** | 2018 | AES-CCMP (GCMP-256 in the Enterprise 192-bit mode) | **SAE** (Simultaneous Authentication of Equals, "Dragonfly") replaces the pre-shared-key handshake and **resists offline guessing**; provides **forward secrecy** |
 
 **Forward secrecy** means capturing today's traffic doesn't help decrypt it later, even if the password leaks. **WPA2/WPA3-Enterprise** (802.1X with a RADIUS server) gives each user their own credentials instead of one shared passphrase, which is the right choice for organizations.
 

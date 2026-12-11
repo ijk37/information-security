@@ -60,7 +60,7 @@ Now it's measurable, it has an owner, and it points directly at a control (MFA).
 
 ## Q4: Qualitative scoring
 
-Using a 1–5 scale for likelihood and impact (score = L × I; 15–25 High, 8–14 Medium, 1–7 Low), score and rank:
+Using a 1–5 scale for likelihood and impact (score = L × I; 17–25 Critical, 10–16 High, 5–9 Moderate, 1–4 Low, the example bands from the notes), score and rank:
 
 | Risk | Likelihood | Impact |
 |------|-----------|--------|
@@ -72,9 +72,9 @@ Using a 1–5 scale for likelihood and impact (score = L × I; 15–25 High, 8�
 **Solution**
 
 ```text
-A: 4 × 5 = 20  High      ← treat first
-C: 3 × 4 = 12  Medium
-B: 1 × 5 =  5  Low (but high impact: consider insurance or a DR site)
+A: 4 × 5 = 20  Critical  ← treat first
+C: 3 × 4 = 12  High
+B: 1 × 5 =  5  Moderate (rare, but catastrophic: consider insurance or a DR site)
 D: 2 × 2 =  4  Low
 ```
 
@@ -84,8 +84,8 @@ Qualitative scoring is fast and good for **prioritizing**, but subjective. Watch
 
 ## Q5: SLE, ARO, ALE
 
-1. A laptop fleet incident: asset value **$120,000**, exposure factor **0.75**, expected **4 times a year**.
-2. A data center: asset value **$2,000,000**, exposure factor **0.6** for a major flood, expected **once every 20 years**.
+1. An online store's web platform: asset value **$400,000**, exposure factor **0.15** for a day-long DDoS outage, expected **3 times a year**.
+2. A warehouse-management system: asset value **$1,500,000**, exposure factor **0.4** for a ransomware attack, expected **once every 8 years**.
 
 Compute SLE and ALE for each.
 
@@ -94,36 +94,41 @@ Compute SLE and ALE for each.
 ```text
 SLE = AV × EF        ALE = SLE × ARO
 
-1.  SLE = 120,000 × 0.75 = $90,000
-    ALE = 90,000 × 4     = $360,000 per year
+1.  SLE = 400,000 × 0.15 = $60,000
+    ALE = 60,000 × 3     = $180,000 per year
 
-2.  SLE = 2,000,000 × 0.6 = $1,200,000
-    ARO = 1/20 = 0.05
-    ALE = 1,200,000 × 0.05 = $60,000 per year
+2.  SLE = 1,500,000 × 0.4 = $600,000
+    ARO = 1/8 = 0.125
+    ALE = 600,000 × 0.125 = $75,000 per year
 ```
 
-The rare disaster has a far larger **single** loss but a smaller **annual** expectation. Both numbers matter: ALE drives budgeting; SLE drives survivability, insurance, and DR planning.
+The rare ransomware attack has a far larger **single** loss but a smaller **annual** expectation. Both numbers matter: ALE drives budgeting; SLE drives survivability, insurance, and DR planning.
 
 ---
 
 ## Q6: Is the control worth it?
 
-A customer database is worth **$600,000**. A breach would expose **25%** of its value and is expected **once every 3 years**. A control costing **$18,000 per year** would cut the ARO to **0.1**.
+A clinic's patient-scheduling system is valued at **$800,000**. A ransomware attack would destroy **30%** of its value and is expected **once every 2 years**. A control package costing **$40,000 per year** (EDR plus immutable backups) would cut the ARO to **0.25** and, because recovery would be faster, the exposure factor to **20%**.
 
-Compute ALE before and after, the control's net value, and ROSI.
+Compute ALE before and after, the control's net value, and ROSI. Then redo the calculation assuming the control only cuts the ARO to **0.4**.
 
 **Solution**
 
 ```text
-SLE         = 600,000 × 0.25        = $150,000
-ALE before  = 150,000 × (1/3)       = $50,000
-ALE after   = 150,000 × 0.1         = $15,000
-Risk reduction = 50,000 − 15,000    = $35,000
-Net value   = 35,000 − 18,000       = $17,000 per year   → worth it
-ROSI        = (35,000 − 18,000) / 18,000 ≈ 0.94 = 94%
+SLE before  = 800,000 × 0.30        = $240,000
+ALE before  = 240,000 × 0.5         = $120,000
+SLE after   = 800,000 × 0.20        = $160,000
+ALE after   = 160,000 × 0.25        = $40,000
+Risk reduction = 120,000 − 40,000   = $80,000
+Net value   = 80,000 − 40,000       = $40,000 per year   → worth it
+ROSI        = 40,000 / 40,000       = 100%
+
+Sensitivity (the ARO only falls to 0.4):
+ALE after   = 160,000 × 0.4         = $64,000
+Net value   = (120,000 − 64,000) − 40,000 = $16,000      ROSI = 40%
 ```
 
-State your assumptions. EF and ARO are estimates, so a sensitivity check helps (what if the ARO is really 0.2?).
+The control still pays for itself under the pessimistic assumption, which makes the recommendation much sturdier. This control lowers **both** likelihood (ARO) and impact (EF), and a good analysis credits both. State your assumptions: EF and ARO are estimates.
 
 ---
 

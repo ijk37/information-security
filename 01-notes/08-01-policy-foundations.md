@@ -70,7 +70,7 @@ Management balances **security, usability, cost, productivity, and compliance**.
 | Document | Answers | Mandatory? | Changes | Example (passwords) |
 |----------|---------|------------|---------|---------------------|
 | **Policy** | **What** must be done, and **why** | Yes | Rarely; stable, high-level | "Users must protect account credentials and must not share passwords." |
-| **Standard** | **What specific rule** must be met | Yes | More often, as technology changes | "Passwords must be at least 12 characters; MFA required for privileged and remote accounts." |
+| **Standard** | **What specific rule** must be met | Yes | More often, as technology changes | "Passwords must be at least 15 characters; MFA required for privileged and remote accounts." |
 | **Procedure** | **How**, step by step | Yes (for those performing it) | As systems and tools change | "Service desk: verify identity with the approved process, then reset via the admin console…" |
 | **Guideline** | **What's recommended** | **No**; advisory | As needed | "Employees are encouraged to use the approved password manager." |
 

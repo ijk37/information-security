@@ -22,7 +22,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PBKDF2_ITERS = 600_000                 # OWASP 2023 guidance for PBKDF2-HMAC-SHA256
-SCRYPT = dict(n=2 ** 14, r=8, p=1)     # ~16 MiB of memory per hash
+SCRYPT = dict(n=2 ** 14, r=8, p=1)     # ~16 MiB per hash; lab-sized (OWASP's production minimum is N=2**17, ~128 MiB)
 
 # A fake user table. Some passwords are weak on purpose.
 USERS = {

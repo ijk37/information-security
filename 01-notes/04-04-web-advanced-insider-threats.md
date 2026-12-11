@@ -6,7 +6,7 @@ This lesson finishes the threat survey with three very different problems: **web
 
 ## Injection: the Root Cause
 
-SQL injection and cross-site scripting share one root cause: **mixing untrusted data with code** that an interpreter will execute, without a proper boundary between them. Injection has been near the top of the **OWASP Top 10** list of web application risks for two decades.
+SQL injection and cross-site scripting share one root cause: **mixing untrusted data with code** that an interpreter will execute, without a proper boundary between them. Injection has appeared in every edition of the **OWASP Top 10** list of web application risks, and it ranked first in 2010, 2013, and 2017.
 
 ---
 

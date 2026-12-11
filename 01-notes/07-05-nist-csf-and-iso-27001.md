@@ -8,7 +8,7 @@ A **framework** gives an organization a common structure and vocabulary for mana
 
 Published by the US National Institute of Standards and Technology in **February 2024** (version 1.0 was 2014), CSF 2.0 helps organizations of any size and sector **understand, assess, prioritize, and communicate** cybersecurity risk.
 
-- The **CSF Core** is organized into **six Functions**, which divide into **Categories** and **Subcategories** (specific outcomes).
+- The **CSF Core** is organized into **six Functions**, which divide into **22 Categories** and **106 Subcategories** (specific outcomes).
 - CSF 2.0 **added GOVERN** as a new core Function, making cybersecurity risk governance and its link to enterprise risk management explicit.
 - The Functions work **concurrently and continuously**, not as a one-time sequence.
 - The CSF describes **outcomes**, the "what," and leaves organizations flexibility in **how** to achieve them.

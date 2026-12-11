@@ -28,7 +28,7 @@ See, with numbers from your own machine, why passwords must be stored with a **u
 |---------|--------------------------|
 | Plain SHA-256 | hash each guess **once** and compare against every user at the same time; identical passwords show identical hashes |
 | Salted SHA-256 | must attack each user separately, but each guess is still very fast |
-| PBKDF2 / scrypt | each guess costs hundreds of thousands of iterations (and, for scrypt, memory), per user |
+| PBKDF2 / scrypt | each guess is deliberately expensive (600,000 iterations for PBKDF2, a large block of memory for scrypt), and the cost is paid again for every user |
 
 Read first: [03-01 Factors & Password Storage](../../01-notes/03-01-factors-and-password-storage.md) and [03-02 Password Cracking & Entropy](../../01-notes/03-02-password-cracking-and-entropy.md).
 
@@ -81,6 +81,9 @@ scrypt (N=16384, r=8)                                      27.9
 ```
 
 Rates and times are from one run and **will differ on your machine**; the cracked accounts will not. Note how the slow hashes turn 0.02 seconds into hours, for a *tiny* wordlist; real attackers use billions of guesses, which is exactly why the work factor matters.
+
+> [!NOTE]
+> The lab's scrypt setting (N = 2^14, about 16 MiB per hash) keeps runs quick and stays inside Python's default scrypt memory limit. OWASP's minimum for production is N = 2^17 (about 128 MiB per hash), which makes every guess roughly 8 times slower again.
 
 `entropy` output for the three examples:
 

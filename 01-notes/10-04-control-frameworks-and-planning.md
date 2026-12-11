@@ -130,6 +130,18 @@ The technical half of the course gives you the **tools**; the management half sh
 
 ---
 
+## Quick Reference
+
+| Item | Key point |
+|------|-----------|
+| CSF 2.0 mapping | Map controls to the six Functions to expose gaps (often Detect and Recover) |
+| NIST SP 800-53 Rev. 5 | Catalog of security and privacy controls in 20 families (AC, IA, IR, CP, …) |
+| NIST SP 800-53B | Low, Moderate, and High baselines as tailoring starting points |
+| Tailoring | Select controls for your scope, risk, and resources; never copy the whole catalog |
+| Control register | Risk, control, nature/function, owner, evidence |
+| Budget priorities | Rank by risk reduction; state the residual risk |
+| Management decision | Risk + cost + owner + timeline + measurable evidence |
+
 ## Common Mistakes
 
 - Copying an entire control catalog instead of tailoring it.
