@@ -47,9 +47,9 @@ All IP addresses are from the RFC 5737 documentation ranges and all usernames ar
 1. **Hunt by hand first.** Open `auth_log.csv` in a spreadsheet. Sort and filter by `result`, `src_ip` and `user`. Can you spot the four attacks without code? Write down times and sources.
 2. **Run the detections:** `python triage.py`. Compare with your manual findings.
 3. **Tune and break.** Change one threshold at a time and record what happens, for example:
-   - `BRUTE_FAILS = 50`: is the brute force still caught? (Look at [4]: another detection partly covers the gap. That is defense in depth for detections.)
-   - `SPRAY_VALID = 0.0`: what new false positive appears, and why does the "real accounts" condition fix it?
-   - `MAX_KMH = 30000`: what slips through?
+    - `BRUTE_FAILS = 50`: is the brute force still caught? (Look at [4]: another detection partly covers the gap. That is defense in depth for detections.)
+    - `SPRAY_VALID = 0.0`: what new false positive appears, and why does the "real accounts" condition fix it?
+    - `MAX_KMH = 30000`: what slips through?
 4. **New day:** `python generate_logs.py --seed 7`, then `python triage.py`. Do your thresholds still hold?
 5. **Respond.** Write a short incident ticket: timeline, affected accounts, evidence, containment taken, and follow-up controls.
 

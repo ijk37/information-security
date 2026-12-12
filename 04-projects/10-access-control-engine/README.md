@@ -63,9 +63,9 @@ Read first: [09-02 Access-Control Principles](../../01-notes/09-02-access-contro
    Why is chen allowed to approve PAY-1001 but not PAY-1003? Is the static SoD conflict for chen still a problem if the dynamic rule blocks self-approval?
 3. **Governance checks:** run `sod` and `review`. For each finding, write the remediation (who does what, by when).
 4. **Extend the policy** (edit `policy.json` only, no code changes):
-   - Add a `Teaching Assistant` role that may **read** grades for assigned courses but never edit them.
-   - Add a deny rule: no grade edits between 22:00 and 06:00 (use a `context.hour` attribute).
-   - Add tests for both, with expected decisions, and make `test` pass.
+    - Add a `Teaching Assistant` role that may **read** grades for assigned courses but never edit them.
+    - Add a deny rule: no grade edits between 22:00 and 06:00 (use a `context.hour` attribute).
+    - Add tests for both, with expected decisions, and make `test` pass.
 5. **Break it on purpose:** delete the `user.status == active` condition from `faculty-edit-own-course`. Which test fails, and what real-world incident does that represent?
 
 ## ▶️ Expected output (`python access_engine.py demo`)

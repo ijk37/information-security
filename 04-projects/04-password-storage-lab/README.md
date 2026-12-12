@@ -48,10 +48,10 @@ Read first: [03-01 Factors & Password Storage](../../01-notes/03-01-factors-and-
    python password_lab.py entropy "sunshine" "Tr0ub4dor&3" "correct horse battery staple"
    ```
 4. Answer:
-   - Why did alice and dave fall together in the unsalted table?
-   - Which accounts survived the dictionary attack, and why? Would they survive a bigger wordlist?
-   - The character-pool estimate says `Tr0ub4dor&3` has about 72 bits. Why is that an overestimate for a human-chosen password?
-   - PBKDF2 at 600,000 iterations takes roughly 0.1 s per login on one core. Is that an acceptable cost for a website? For an attacker?
+    - Why did alice and dave fall together in the unsalted table?
+    - Which accounts survived the dictionary attack, and why? Would they survive a bigger wordlist?
+    - The character-pool estimate says `Tr0ub4dor&3` has about 72 bits. Why is that an overestimate for a human-chosen password?
+    - PBKDF2 at 600,000 iterations takes roughly 0.1 s per login on one core. Is that an acceptable cost for a website? For an attacker?
 
 ## ▶️ Expected output (`python password_lab.py demo`)
 

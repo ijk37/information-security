@@ -117,6 +117,7 @@ markdown_extensions:
   - admonition
   - attr_list                     # enables { .class } on links → the home-page cards
   - md_in_html                    # lets Markdown links inside <div markdown> get rewritten
+  - sane_lists                    # a list that starts at 2. keeps its number
   - tables
   - pymdownx.superfences
   - pymdownx.tasklist: { custom_checkbox: true }   # policy checklists
@@ -129,6 +130,7 @@ Key plugin/extension roles:
 - **`callouts`**: so `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]` (quotes on GitHub) become styled admonitions on the site. One syntax, both platforms.
 - **`md_in_html` + `<div markdown>`**: MkDocs rewrites Markdown links to `.html`, but **not** raw `<a href="x.md">`. So all navigation must be **Markdown links inside a `markdown`-enabled div**, never raw HTML anchors (see §8).
 - **`attr_list`**: lets `[Text](url){ .isec-card }` become styled cards on the home page.
+- **`sane_lists`**: Python-Markdown otherwise renumbers an ordered list from 1 whatever its first number, which breaks exercise answers and tasks that continue a list after a code block. Indent a sub-list **4 spaces** under its item: Python-Markdown does not nest a 3-space sub-list, and with `sane_lists` it runs into the item's text.
 - **`navigation.indexes`**: turns each `README.md` into its folder's index, so section URLs are clean directories.
 
 > [!IMPORTANT]
@@ -295,7 +297,7 @@ QUESTIONS["01"] = [
 ## 11. Replicate this in a new repo: checklist
 
 1. **Content first.** Put `README.md` in each top-level content folder; write `index.md` as the home page.
-2. **Add MkDocs config.** `mkdocs.yml` with `docs_dir: .`, `use_directory_urls: false`, `same-dir` + `callouts` plugins, `md_in_html` + `attr_list`, custom palette. `requirements.txt` with `mkdocs-material`, `mkdocs-callouts`, `mkdocs-same-dir`.
+2. **Add MkDocs config.** `mkdocs.yml` with `docs_dir: .`, `use_directory_urls: false`, `same-dir` + `callouts` plugins, `md_in_html` + `attr_list` + `sane_lists`, custom palette. `requirements.txt` with `mkdocs-material`, `mkdocs-callouts`, `mkdocs-same-dir`.
 3. **Brand it.** Copy `assets/` (banner, `extra.css` variables, favicon and logo); adjust colors and the live-site badge URL.
 4. **Standardize navigation.** Every README uses the `<div align="center" markdown>` block with Markdown (not raw-HTML) links, the banner, and the live-site badge.
 5. **Add `tools/finalize.py`** (and `tools/validate_quiz.py` if there's a quiz) and run them before building.

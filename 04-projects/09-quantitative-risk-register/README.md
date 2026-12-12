@@ -49,9 +49,9 @@ Read first: [07-03 Quantitative Risk](../../01-notes/07-03-quantitative-risk.md)
 1. **By hand first:** compute SLE, ALE, ALE after, value and ROSI for R1 and R2. Check with the script.
 2. **Run it:** `python risk_register.py` (default budget $60,000).
 3. **Interpret:**
-   - The data center flood (R3) has the second-highest ALE but a *low* qualitative score. Why do the two methods disagree, and which would you trust for a once-in-20-years event?
-   - The off-site DR replica (R3) has a value of exactly $0. Would you still fund it? What doesn't the formula capture?
-   - The WAF (R5) has negative value. Name two reasons a company might buy it anyway.
+    - The data center flood (R3) has the second-highest ALE but a *low* qualitative score. Why do the two methods disagree, and which would you trust for a once-in-20-years event?
+    - The off-site DR replica (R3) has a value of exactly $0. Would you still fund it? What doesn't the formula capture?
+    - The WAF (R5) has negative value. Name two reasons a company might buy it anyway.
 4. **Change the budget:** run with `--budget 30000` and `--budget 120000`. What changes, and what is the residual (accepted) risk each time?
 5. **Your own register:** copy `risks.csv` to `my_risks.csv` and write 6–8 risks for a small organization you know (anonymize it). Justify every AV, EF and ARO in a sentence. Run `python risk_register.py --csv my_risks.csv`.
 
